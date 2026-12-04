@@ -1,5 +1,7 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
@@ -7,7 +9,9 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 expat:
 - '2'
 freetype:
@@ -16,6 +20,8 @@ glib:
 - '2'
 libiconv:
 - '1'
+libintl_devel:
+- '0.22'
 libjpeg_turbo:
 - '3'
 liblzma_devel:
