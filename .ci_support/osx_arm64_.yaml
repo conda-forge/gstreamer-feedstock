@@ -41,7 +41,7 @@ libxml2_devel:
 macos_machine:
 - arm64-apple-darwin20.0.0
 mpg123:
-- '1.33'
+- '1.34'
 openssl:
 - '3.5'
 pango:

@@ -45,7 +45,7 @@ libxcb:
 libxml2_devel:
 - '2.15'
 mpg123:
-- '1.33'
+- '1.34'
 openssl:
 - '3.5'
 pango:
