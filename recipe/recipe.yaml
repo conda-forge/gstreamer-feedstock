@@ -1,6 +1,6 @@
 schema_version: 1
 context:
-  version: "1.28.9"
+  version: "1.28.10"
 
 recipe:
   name: gstreamer_and_plugins
@@ -8,16 +8,16 @@ recipe:
 
 source:
   - url: https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-${{ version }}.tar.xz
-    sha256: 6dbf744f583131a34845cc641e803843766a9ba80ce00378a9043fd6d8d5fb38
+    sha256: 041320e1889a998af84084546dbc4028d977727c4b9e247e67b6716dc0e597f8
   - url: https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-${{ version }}.tar.xz
-    sha256: c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1
+    sha256: b8794b37bf24ab961444a32e4584d80718ef46f6172b5894a1cff472703520ab
     target_directory: plugins_base
   - url: https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plugins-good-${{ version }}.tar.xz
-    sha256: e518cd97483706a252e95e60312a22d23dec6f5e7673af6f5bde719c3a9ca7f4
+    sha256: 1d5b4eadb355abebc73007431040802697331f50800b301369dcdbe1435ecd80
     target_directory: plugins_good
 
 build:
-  number: 4
+  number: 0
 
 outputs:
   - package:
